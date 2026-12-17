@@ -8,8 +8,13 @@ export function generateStaticParams() {
   return SAMPLE_JOBS.map((job) => ({ slug: job.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const job = SAMPLE_JOBS.find((j) => j.slug === params.slug);
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const job = SAMPLE_JOBS.find((j) => j.slug === slug);
   if (!job) return { title: "Role Not Found — Olympus Talent" };
   return {
     title: `${job.title} — ${job.location} | Olympus Talent`,
@@ -17,12 +22,13 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-export default function JobDetailPage({
+export default async function JobDetailPage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const job = SAMPLE_JOBS.find((j) => j.slug === params.slug);
+  const { slug } = await params;
+  const job = SAMPLE_JOBS.find((j) => j.slug === slug);
   if (!job) notFound();
 
   const functionColors: Record<string, string> = {
