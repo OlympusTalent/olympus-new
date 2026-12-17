@@ -8,10 +8,11 @@ A dark, editorial platform with a violet→cyan signature gradient, glassmorphis
 
 ## 1. Logo
 
-Simplified OT monogram in a circle for nav, with OLYMPUS/TALENT wordmark stacked beside it.
+Mountain mark in a circle (`components/mountain-mark.tsx`), with OLYMPUS/TALENT wordmark stacked beside it.
 
 Usage:
-- Circle: 36px, 1px border `ot-smoke/40`, "OT" in 10px bold, tracking 0.15em.
+- Nav: 72px circle, 2px border `white/50`, mark 56px wide in white.
+- Footer: 48px circle, 1px border `ot-smoke/40`, mark 36px wide in `ot-bone`.
 - Wordmark: OLYMPUS 11px, tracking 0.28em, bold. TALENT 8px, tracking 0.36em, smoke.
 - Greek meander pattern retained as decorative section breaks (not in logo).
 

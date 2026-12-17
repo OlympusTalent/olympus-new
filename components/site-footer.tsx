@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AwardBadge } from "@/components/award-badge";
+import { MountainMark } from "@/components/mountain-mark";
 
 export function SiteFooter() {
   return (
@@ -8,10 +9,8 @@ export function SiteFooter() {
         <div className="grid lg:grid-cols-12 gap-10 mb-12">
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-9 h-9 rounded-full border border-ot-smoke/40 flex items-center justify-center">
-                <span className="text-[10px] font-bold tracking-[.15em] text-ot-bone">
-                  OT
-                </span>
+              <div className="w-12 h-12 rounded-full border border-ot-smoke/40 flex items-center justify-center">
+                <MountainMark className="w-9 text-ot-bone" />
               </div>
               <div className="flex flex-col leading-none">
                 <span className="text-[11px] tracking-[.28em] font-bold text-ot-bone">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MountainMark } from "@/components/mountain-mark";
 
 const NAV = [
   { label: "The Problem", href: "/#problem" },
@@ -13,9 +14,9 @@ export function SiteNav() {
   return (
     <header className="sticky top-0 z-40 bg-ot-obsidian/85 backdrop-blur-lg border-b border-ot-steel/50">
       <div className="max-w-wide mx-auto px-6 md:px-12 lg:px-20 h-24 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-4">
+        <Link href="/" aria-label="Olympus Talent home" className="flex items-center gap-4">
           <div className="w-[4.5rem] h-[4.5rem] rounded-full border-2 border-white/50 flex items-center justify-center">
-            <span className="text-xl font-bold tracking-[.15em] text-white">OT</span>
+            <MountainMark className="w-14 text-white" />
           </div>
           <span className="hidden sm:flex flex-col leading-none">
             <span className="text-base tracking-[.28em] font-bold text-white">OLYMPUS</span>
